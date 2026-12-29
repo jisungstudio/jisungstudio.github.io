@@ -247,6 +247,15 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
   .foot-grid{grid-template-columns:1fr 1fr;gap:22px}
   .cta-box{padding:24px 20px}
 }
+/* free game banner */
+.game-banner{display:flex;align-items:center;gap:16px;margin-top:16px;padding:18px 20px;border-radius:16px;text-decoration:none;color:#eaf1ff;background:linear-gradient(120deg,#0b1230,#1a1140 60%,#3a1240);border:1px solid rgba(140,170,255,.28);transition:transform .18s ease,box-shadow .18s ease}
+.game-banner:hover{transform:translateY(-2px);box-shadow:0 14px 30px -14px rgba(40,50,130,.55)}
+.game-banner .gb-ico{flex:0 0 40px;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:17px;color:#04121a;background:linear-gradient(135deg,#5be1ff,#8c7bff 55%,#ff5bd0);font-weight:900}
+.game-banner .gb-tx{display:flex;flex-direction:column;gap:2px;min-width:0}
+.game-banner .gb-tx b{font-size:16px;font-weight:800;letter-spacing:-.01em}
+.game-banner .gb-tx span{font-size:13px;color:#b7c3e6;line-height:1.45}
+.game-banner .gb-go{margin-left:auto;flex:0 0 auto;font-size:13.5px;font-weight:800;color:#5be1ff;white-space:nowrap}
+@media (max-width:640px){.game-banner{flex-wrap:wrap;gap:10px}.game-banner .gb-go{margin-left:0;width:100%}}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *{transition:none !important}
@@ -452,6 +461,12 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
         </a>
 
       </div>
+
+      <a class="game-banner" href="/prism-bastion/">
+        <span class="gb-ico" aria-hidden="true">▲</span>
+        <span class="gb-tx"><b>New free game: Prism Bastion</b><span>Neon tower defense — 4 towers, 15 waves, endless mode. Plays in your browser, works offline, no sign-up.</span></span>
+        <span class="gb-go">Play free →</span>
+      </a>
     </div>
   </section>
 
@@ -582,6 +597,7 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
         <a href="/brand-kit-lite/">Brand Kit Lite</a>
         <a href="/scopeguard-lite/">ScopeGuard Lite</a>
         <a href="/gumroad-license-checker/">Gumroad License Key Inspector</a>
+        <a href="/prism-bastion/">Prism Bastion (free game)</a>
       </div>
       <div class="foot-col">
         <h4>Studio</h4>
