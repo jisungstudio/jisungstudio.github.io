@@ -264,6 +264,16 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
   html{scroll-behavior:auto}
   *{transition:none !important}
 }
+/* launch codes + tool→kit match (added 2026-12-31) */
+.tool-kit{align-self:flex-start;padding:4px 9px;border-radius:8px;background:var(--brand-soft);border:1px solid #f3d3c1;color:var(--brand-deep);font-size:11.5px;font-weight:750;letter-spacing:.01em}
+.tool-kit b{font-weight:850}
+.kits-offers{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0}
+.kits-offers .ko-tag{display:inline-flex;align-items:center;padding:5px 11px;border-radius:999px;background:rgba(232,83,31,.22);border:1px dashed rgba(255,156,110,.7);color:#ffd0b8;font-size:11.5px;font-weight:850;letter-spacing:.06em;text-transform:uppercase}
+.kits-offers a{display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);color:#ffd0b8;font-size:12px;font-weight:750;text-decoration:none}
+.kits-offers a b{color:#fff;font-weight:850;letter-spacing:.02em}
+.kits-offers a:hover{background:rgba(255,255,255,.12);border-color:rgba(255,156,110,.6)}
+.kit-price s{font-size:15px;font-weight:600;color:#a89e92}
+.kit-price .kit-was-tag{margin-left:4px;padding:2px 8px;border-radius:999px;background:rgba(232,83,31,.25);border:1px dashed rgba(255,156,110,.75);color:#ffd0b8;font-size:11px;font-weight:800;letter-spacing:.02em}
 </style>
 </head>
 <body>
@@ -371,6 +381,7 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
             <li>7 currencies, live recalculation, dark mode</li>
             <li>Your numbers stay in this browser</li>
           </ul>
+          <div class="tool-kit">Full kit: <b>Solo Studio OS</b> — $19</div>
           <div class="tool-open"><span>Open rate calculator <span class="arr" aria-hidden="true">→</span></span><span class="tool-path">/rate-check/</span></div>
         </a>
 
@@ -386,6 +397,7 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
             <li>Items, tax rate, 9 currencies, auto totals</li>
             <li>Draft saved only in your browser</li>
           </ul>
+          <div class="tool-kit">Full kit: <b>Solo Studio OS</b> — $19</div>
           <div class="tool-open"><span>Open invoice generator <span class="arr" aria-hidden="true">→</span></span><span class="tool-path">/invoice-generator/</span></div>
         </a>
 
@@ -401,6 +413,7 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
             <li>QR code in PNG and SVG, 256–1024 px</li>
             <li>Works offline — no redirect service in the middle</li>
           </ul>
+          <div class="tool-kit">Full kit: <b>Client OS</b> — $29→$24, code <b>LAUNCH24</b></div>
           <div class="tool-open"><span>Open UTM &amp; QR builder <span class="arr" aria-hidden="true">→</span></span><span class="tool-path">/utm-qr-builder/</span></div>
         </a>
 
@@ -416,6 +429,7 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
             <li>Exact Steam capsule dimensions</li>
             <li>Exports straight to PNG</li>
           </ul>
+          <div class="tool-kit">Full kit: <b>Capsule Studio</b> — $19→$14, code <b>CAPSULE14</b></div>
           <div class="tool-open"><span>Open Capsule Studio Lite <span class="arr" aria-hidden="true">→</span></span><span class="tool-path">/capsule-studio-lite/</span></div>
         </a>
 
@@ -431,6 +445,7 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
             <li>Live WCAG 2.1 AA / AAA contrast results</li>
             <li>One-click CSS token copy</li>
           </ul>
+          <div class="tool-kit">Full kit: <b>Brand Kit Studio</b> — $19→$14, code <b>BRAND14</b></div>
           <div class="tool-open"><span>Open Brand Kit Lite <span class="arr" aria-hidden="true">→</span></span><span class="tool-path">/brand-kit-lite/</span></div>
         </a>
 
@@ -446,6 +461,7 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
             <li>Unbilled value and change-order total</li>
             <li>Copy-ready client message</li>
           </ul>
+          <div class="tool-kit">Full kit: <b>ScopeGuard Studio</b> — $19→$14, code <b>SCOPE14</b></div>
           <div class="tool-open"><span>Open ScopeGuard Lite <span class="arr" aria-hidden="true">→</span></span><span class="tool-path">/scopeguard-lite/</span></div>
         </a>
 
@@ -461,6 +477,7 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
             <li>Explains refunds, disputes &amp; ended memberships</li>
             <li>Saved-response evaluator for testing your code</li>
           </ul>
+          <div class="tool-kit">Full kit: <b>LicenseGate Studio</b> — $19→$14, code <b>EXT14</b></div>
           <div class="tool-open"><span>Open License Key Inspector <span class="arr" aria-hidden="true">→</span></span><span class="tool-path">/gumroad-license-checker/</span></div>
         </a>
 
@@ -512,6 +529,14 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
         <h2 id="kits-title">Free tools cover one job. The kits cover the whole workflow.</h2>
         <p>One-time price, no subscription. Single HTML files that run offline, just like the free tools — yours to keep.</p>
       </div>
+      <div class="kits-offers" aria-label="Launch offer codes — live now">
+        <span class="ko-tag">Launch codes · live now</span>
+        <a href="https://jisungstudio.gumroad.com/l/solo-studio-client-os?offer_code=LAUNCH24" target="_blank" rel="noopener"><b>LAUNCH24</b> Client OS $29 → $24</a>
+        <a href="https://jisungstudio.gumroad.com/l/capsule-studio?offer_code=CAPSULE14" target="_blank" rel="noopener"><b>CAPSULE14</b> Capsule Studio $19 → $14</a>
+        <a href="https://jisungstudio.gumroad.com/l/brand-kit-studio?offer_code=BRAND14" target="_blank" rel="noopener"><b>BRAND14</b> Brand Kit Studio $19 → $14</a>
+        <a href="https://jisungstudio.gumroad.com/l/scopeguard-studio?offer_code=SCOPE14" target="_blank" rel="noopener"><b>SCOPE14</b> ScopeGuard Studio $19 → $14</a>
+        <a href="https://jisungstudio.gumroad.com/l/licensegate-studio?offer_code=EXT14" target="_blank" rel="noopener"><b>EXT14</b> LicenseGate Studio $19 → $14</a>
+      </div>
       <div class="kits-grid">
         <a class="kit-card" href="https://jisungstudio.gumroad.com/l/solo-studio-os" target="_blank" rel="noopener">
           <span class="kit-tier">Good · The money toolkit</span>
@@ -520,12 +545,12 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
           <div class="kit-price">$19 <span>one-time</span></div>
           <div class="kit-go"><span>View on Gumroad</span><span class="arr" aria-hidden="true">↗</span></div>
         </a>
-        <a class="kit-card" href="https://jisungstudio.gumroad.com/l/solo-studio-client-os" target="_blank" rel="noopener">
-          <span class="kit-tier">Better · Win the client</span>
+        <a class="kit-card" href="https://jisungstudio.gumroad.com/l/solo-studio-client-os?offer_code=LAUNCH24" target="_blank" rel="noopener">
+          <span class="kit-tier">Better · Win the client · Code LAUNCH24</span>
           <h3>Solo Studio Client OS</h3>
           <p>Win and onboard the client: a three-option proposal builder, plain-English contract &amp; SOW generator, 18-item onboarding checklist, change orders, handoff document and 24 client scripts.</p>
-          <div class="kit-price">$29 <span>one-time</span></div>
-          <div class="kit-go"><span>View on Gumroad</span><span class="arr" aria-hidden="true">↗</span></div>
+          <div class="kit-price">$24 <s>$29</s> <span class="kit-was-tag">Code LAUNCH24</span></div>
+          <div class="kit-go"><span>View on Gumroad — $24 with code</span><span class="arr" aria-hidden="true">↗</span></div>
         </a>
         <a class="kit-card feature" href="https://jisungstudio.gumroad.com/l/studio-complete" target="_blank" rel="noopener">
           <span class="kit-tier">Best value · Save $9</span>
@@ -535,7 +560,7 @@ details.faq .answer a{color:var(--brand-deep);font-weight:700}
           <div class="kit-go"><span>View the bundle</span><span class="arr" aria-hidden="true">↗</span></div>
         </a>
       </div>
-      <p class="kits-also">Also from Jisung Studio: <a href="https://jisungstudio.gumroad.com/l/capsule-studio" target="_blank" rel="noopener">Capsule Studio — $19</a> for Steam &amp; itch store art, and <a href="https://jisungstudio.gumroad.com/l/brand-kit-studio" target="_blank" rel="noopener">Brand Kit Studio — $19</a> for full brand systems, plus <a href="https://jisungstudio.gumroad.com/l/scopeguard-studio" target="_blank" rel="noopener">ScopeGuard Studio — $19</a> for scope control and signable change orders, and <a href="https://jisungstudio.gumroad.com/l/licensegate-studio" target="_blank" rel="noopener">LicenseGate Studio — $19</a> for a tested Gumroad paywall starter for Chrome extensions. <a href="https://jisungstudio.gumroad.com/" target="_blank" rel="noopener">See all products ↗</a></p>
+      <p class="kits-also">Also from Jisung Studio: <a href="https://jisungstudio.gumroad.com/l/capsule-studio?offer_code=CAPSULE14" target="_blank" rel="noopener">Capsule Studio — $19, code CAPSULE14 → $14</a> for Steam &amp; itch store art, and <a href="https://jisungstudio.gumroad.com/l/brand-kit-studio?offer_code=BRAND14" target="_blank" rel="noopener">Brand Kit Studio — $19, code BRAND14 → $14</a> for full brand systems, plus <a href="https://jisungstudio.gumroad.com/l/scopeguard-studio?offer_code=SCOPE14" target="_blank" rel="noopener">ScopeGuard Studio — $19, code SCOPE14 → $14</a> for scope control and signable change orders, and <a href="https://jisungstudio.gumroad.com/l/licensegate-studio?offer_code=EXT14" target="_blank" rel="noopener">LicenseGate Studio — $19, code EXT14 → $14</a> for a tested Gumroad paywall starter for Chrome extensions. <a href="https://jisungstudio.gumroad.com/" target="_blank" rel="noopener">See all products ↗</a></p>
     </div>
   </section>
 
