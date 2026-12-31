@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Gumroad License Key Inspector — free tool by Jisung Studio</title>
-  <meta name="description" content="Paste a Gumroad product ID and a license key to see exactly what Gumroad's verify API says — active, refunded, disputed, ended membership, unknown or rate-limited — and what your app should do about it. Free, no signup, runs in your browser.">
+  <title>Gumroad License Key Checker &amp; Tester — Free, No Signup</title>
+  <meta name="description" content="Free Gumroad license key checker: paste a product ID and a license key to test what Gumroad's verify API returns — active, refunded, disputed, cancelled or invalid — and what your app should do next. No signup; runs in your browser.">
   <link rel="canonical" href="https://jisungstudio.github.io/gumroad-license-checker/">
-  <meta property="og:title" content="Gumroad License Key Inspector">
-  <meta property="og:description" content="See what Gumroad's license verify API really returns for a key — and what your extension or app should do next.">
+  <meta property="og:title" content="Gumroad License Key Checker &amp; Tester — Free">
+  <meta property="og:description" content="Test a Gumroad license key in your browser: see exactly what Gumroad's verify API returns — active, refunded, disputed, cancelled or unknown — and what your app should do.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jisungstudio.github.io/gumroad-license-checker/">
+  <meta name="twitter:card" content="summary">
   <style>
 /* LicenseGate Studio — bundled Inter (latin subset, variable 100-900).
    Embedded so the UI looks the same without any network request. */
@@ -118,6 +119,30 @@
     footer { margin-top: 36px; color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; justify-content: space-between; }
     .samples { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
     code { background: var(--bg); border: 1px solid var(--line); padding: 1px 5px; border-radius: 5px; font-size: 12.5px; }
+    /* Above-the-fold partner offer for the paid kit (added 2026-12-31) */
+    .top-offer { display: flex; align-items: center; gap: 8px 12px; flex-wrap: wrap; margin: -8px 0 18px; padding: 10px 14px; border-radius: 14px;
+      background: linear-gradient(135deg, #1e1b4b, #4c1d95); color: #ede9fe; font-size: 13.5px; line-height: 1.45;
+      box-shadow: 0 8px 22px rgba(76,29,149,.22); }
+    .top-offer-tag { font-size: 10.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; background: rgba(255,255,255,.16); color: #fff; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+    .top-offer-text { flex: 1 1 320px; }
+    .top-offer-text strong { color: #fff; }
+    .top-offer-price { color: #fff; font-weight: 800; white-space: nowrap; }
+    .top-offer-price s { color: #c4b5fd; font-weight: 600; margin-right: 2px; }
+    .top-offer code { background: rgba(255,255,255,.16); border-color: rgba(255,255,255,.28); color: #fff; font-weight: 700; }
+    .top-offer-btn { flex-shrink: 0; background: #fff; color: #312e81; border-radius: 10px; padding: 8px 13px; font-weight: 800; font-size: 13px; white-space: nowrap; }
+    .top-offer-btn:hover { text-decoration: none; background: #f5f3ff; }
+    /* Above-the-fold partner offer for the paid kit (added 2026-12-31) */
+    .top-offer { display: flex; align-items: center; gap: 8px 12px; flex-wrap: wrap; margin: -8px 0 18px; padding: 10px 14px; border-radius: 14px;
+      background: linear-gradient(135deg, #1e1b4b, #4c1d95); color: #ede9fe; font-size: 13.5px; line-height: 1.45;
+      box-shadow: 0 8px 22px rgba(76,29,149,.22); }
+    .top-offer-tag { font-size: 10.5px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; background: rgba(255,255,255,.16); color: #fff; padding: 3px 8px; border-radius: 999px; white-space: nowrap; }
+    .top-offer-text { flex: 1 1 320px; }
+    .top-offer-text strong { color: #fff; }
+    .top-offer-price { color: #fff; font-weight: 800; white-space: nowrap; }
+    .top-offer-price s { color: #c4b5fd; font-weight: 600; margin-right: 2px; }
+    .top-offer code { background: rgba(255,255,255,.16); border-color: rgba(255,255,255,.28); color: #fff; font-weight: 700; }
+    .top-offer-btn { flex-shrink: 0; background: #fff; color: #312e81; border-radius: 10px; padding: 8px 13px; font-weight: 800; font-size: 13px; white-space: nowrap; }
+    .top-offer-btn:hover { text-decoration: none; background: #f5f3ff; }
   </style>
 </head>
 <body>
@@ -127,8 +152,14 @@
       <nav><a href="/">Free tools</a><a href="https://jisungstudio.gumroad.com/l/licensegate-studio?offer_code=EXT14" target="_blank" rel="noopener">LicenseGate Studio — $14 with EXT14</a></nav>
     </header>
 
-    <span class="eyebrow">Free tool · no signup · runs in your browser</span>
-    <h1>Gumroad License Key Inspector</h1>
+    <div class="top-offer" id="topOffer">
+      <span class="top-offer-tag">Paid kit</span>
+      <span class="top-offer-text"><strong>LicenseGate Studio</strong> — the ready-made Gumroad license paywall for Chrome extensions. <span class="top-offer-price"><s>$19</s> $14</span> with code <code>EXT14</code>, applied automatically on that link.</span>
+      <a class="top-offer-btn" href="https://jisungstudio.gumroad.com/l/licensegate-studio?offer_code=EXT14" target="_blank" rel="noopener">Get LicenseGate Studio — $14 →</a>
+    </div>
+
+    <span class="eyebrow">Free Gumroad license key checker · no signup · runs in your browser</span>
+    <h1>Gumroad License Key Checker</h1>
     <p class="lede">Paste your <strong>product ID</strong> and a buyer's <strong>license key</strong> to see exactly what
       Gumroad's verify API returns — and what your extension or app should do about it. It tells an active license apart from
       a refunded, disputed, ended-membership, unknown or rate-limited one.</p>
